@@ -1,3 +1,5 @@
 Welcome to the Mumax3 Adaptive Hysteresis wiki!
 
 This script will create a mumax3 script from am template file and adjust that script to simulate magnetic hysteresis loops with an efficient point density. This is performed by running the hysteresis with a predefined field-step and monitoring the output. In case the change in magnetization becomes too large the mumax3 evaluation will be stopped and the script will be adjusted with a finer field-steps around this position. The mumax3 script is then reevaluated starting from the last valid field-step. This is repeated  until either the change in magnetization at each field-step is sufficiently small, or the field-step becomes too small. Then A specified amount of hysteresis loops is run and the output is again monitored. In case the change in magnetization becomes too large during the hysteresis, the program will revert to adjusting the field-step. If all hysteresis loops ran cleanly the program will shut down and the results can be found in the output folder.
+
+It is planned to expand this software to be able to adapt FORK (first order reversal curve) simulations.
